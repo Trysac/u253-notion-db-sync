@@ -17,8 +17,10 @@ Pull a Notion database into local Markdown files with front matter.
 
 ## Installation
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```bash
-pip install trysac-notion-db-sync
+pip install "git+https://github.com/Trysac/u253-notion-db-sync"
 ```
 
 ## Usage
